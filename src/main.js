@@ -1,4 +1,4 @@
 export const sayHello = (name) => {
-  let message = `Hello ${name}`;
+  const message = `Hello ${name}`;
   console.log(message);
 };
